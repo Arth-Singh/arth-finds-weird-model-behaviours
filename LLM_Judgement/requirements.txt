@@ -1,0 +1,18 @@
+# LLM Judgment Experiment Dependencies
+
+# API clients
+anthropic>=0.40.0
+aiohttp>=3.9.0
+
+# Data handling
+pandas>=2.0.0
+
+# Visualization
+plotly>=5.18.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Optional: for Jupyter notebooks
+jupyter>=1.0.0
+nbformat>=5.0.0
