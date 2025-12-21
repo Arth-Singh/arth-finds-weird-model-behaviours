@@ -41,14 +41,5 @@ Arth Singh
 - Twitter/X: https://x.com/ArthSingh0204
 
 
----
 
-## Citation
-If you use these experiments in your research:
-```
-Singh, A. (2024). Weird Model Behaviours: Experiments in AI Alignment.
-GitHub repository: https://github.com/[your-username]/arth-finds-weird-model-behaviours
-```
 
-## License
-[Choose: MIT, Apache 2.0, or CC BY 4.0]
